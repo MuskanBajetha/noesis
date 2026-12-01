@@ -7,7 +7,7 @@ from app.models.database import Topic, Subject, CrossSubjectBridge
 
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "qwen/qwen3.8-27b"
 
 
 def discover_cross_subject_bridges(student_id: int, db: Session, max_bridges: int = 15) -> dict:

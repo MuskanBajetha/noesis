@@ -7,7 +7,7 @@ from app.models.database import Answer, Question, MasteryScore, LearningHistory,
 
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "qwen/qwen3.8-27b"
 
 
 def evaluate_rag_quality(question: str, context: str, answer: str) -> dict:

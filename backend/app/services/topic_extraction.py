@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "qwen/qwen3.8-27b"
 
 
 def extract_topics_from_text(text: str, subject_name: str, max_topics: int = 8) -> list[dict]:
